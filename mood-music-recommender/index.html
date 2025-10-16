@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mood Music Recommender</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Mood-Based Music Recommender</h1>
+    <p>How are you feeling today?</p>
+    <select id="mood-select">
+      <option value="">Select Mood</option>
+      <option value="happy">Happy</option>
+      <option value="sad">Sad</option>
+      <option value="chill">Chill</option>
+      <option value="energetic">Energetic</option>
+    </select>
+    <button onclick="recommendMusic()">Get Songs</button>
+    <ul id="song-list"></ul>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,103 @@
+/* Mood Music Recommender - Beautiful & Unique Styling */
+
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap');
+
+:root {
+    --primary: #7f53ac;
+    --secondary: #657ced;
+    --accent: #f9d423;
+    --bg: #f6f7fb;
+    --card-bg: #fff;
+    --text: #22223b;
+    --shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.15);
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
+    min-height: 100vh;
+    margin: 0;
+    color: var(--text);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.container {
+    background: var(--card-bg);
+    border-radius: 2rem;
+    box-shadow: var(--shadow);
+    padding: 3rem 2.5rem;
+    max-width: 400px;
+    width: 100%;
+    margin: 2rem;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+
+h1 {
+    font-size: 2.2rem;
+    font-weight: 700;
+    margin-bottom: 1.2rem;
+    background: linear-gradient(90deg, var(--primary), var(--accent));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+input, select, button {
+    font-family: inherit;
+    border: none;
+    outline: none;
+    border-radius: 1.2rem;
+    padding: 0.9rem 1.2rem;
+    margin: 0.6rem 0;
+    width: 100%;
+    font-size: 1rem;
+    background: #f3f4f8;
+    transition: box-shadow 0.2s;
+    box-shadow: 0 2px 8px rgba(127, 83, 172, 0.07);
+}
+
+button {
+    background: linear-gradient(90deg, var(--primary), var(--secondary));
+    color: #fff;
+    font-weight: 700;
+    cursor: pointer;
+    margin-top: 1rem;
+    transition: background 0.2s, transform 0.2s;
+}
+
+button:hover {
+    background: linear-gradient(90deg, var(--accent), var(--secondary));
+    transform: translateY(-2px) scale(1.03);
+}
+
+.recommendation {
+    margin-top: 2rem;
+    padding: 1.5rem 1rem;
+    background: linear-gradient(120deg, #f9d42333 0%, #7f53ac22 100%);
+    border-radius: 1.2rem;
+    font-size: 1.1rem;
+    box-shadow: 0 2px 12px rgba(101, 124, 237, 0.08);
+}
+
+::-webkit-scrollbar {
+    width: 8px;
+    background: #e0e0e0;
+    border-radius: 8px;
+}
+::-webkit-scrollbar-thumb {
+    background: var(--primary);
+    border-radius: 8px;
+}
+
+@media (max-width: 500px) {
+    .container {
+        padding: 2rem 1rem;
+        max-width: 95vw;
+    }
+    h1 {
+        font-size: 1.5rem;
+    }
+}
